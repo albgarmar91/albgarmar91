@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hola, soy Alberto García Martínez
 
-<!--
-**albgarmar91/albgarmar91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero informático en Mairena del Aljarafe, Sevilla. Construyo soluciones digitales sencillas para negocios locales: páginas de contacto, demos de producto y servicios de seguimiento que ayudan a no perder clientes.
 
-Here are some ideas to get you started:
+## En qué estoy ahora
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Validando un servicio de recall preventivo para clínicas veterinarias independientes.
+- Preparando demos y propuestas para negocios de servicios del Aljarafe.
+- Buscando oportunidades laborales en tecnología y proyectos digitales con impacto real en negocios pequeños.
+
+## Proyectos destacados
+
+- **Alberto García · Soluciones digitales**: página comercial de una página, diseño responsive, paleta empresarial y contacto por WhatsApp.
+- **Demo de recall veterinario**: panel ficticio de vencimientos, avisos y citas recuperadas para enseñar el servicio sin datos reales.
+- **Demo de reformas Aljarafe**: página ficticia orientada a solicitudes de presupuesto por WhatsApp.
+
+## Contacto
+
+- LinkedIn: https://www.linkedin.com/in/alberto-garc%C3%ADa-mart%C3%ADnez-5305b7113/
+- Correo: albertogarciasoluciones@gmail.com
